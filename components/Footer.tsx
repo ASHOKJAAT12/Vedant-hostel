@@ -25,7 +25,7 @@ const Footer = () => {
       whileInView="visible"
       variants={containerVariants}
       viewport={{ once: true }}
-      className="bg-gradient-to-br from-gray-900 via-purple-900 to-gray-900 text-white py-16 px-4"
+      className="bg-linear-to-br from-gray-900 via-purple-900 to-gray-900 text-white py-16 px-4"
     >
       <div className="max-w-6xl mx-auto">
         <motion.div
@@ -34,7 +34,7 @@ const Footer = () => {
         >
           {/* Brand */}
           <motion.div variants={itemVariants}>
-            <h3 className="text-2xl font-bold mb-4 bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
+            <h3 className="text-2xl font-bold mb-4 bg-linear-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
               Shree Palace
             </h3>
             <p className="text-gray-300 text-sm leading-relaxed">

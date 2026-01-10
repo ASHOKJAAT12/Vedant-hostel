@@ -26,7 +26,7 @@ export default function Contact() {
   }
 
   return (
-    <div className="pt-32 min-h-screen bg-gradient-to-br from-purple-50 to-pink-50">
+    <div className="pt-32 min-h-screen bg-linear-to-br from-purple-50 to-pink-50">
       <div className="max-w-6xl mx-auto px-4 py-20">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -34,7 +34,7 @@ export default function Contact() {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
-          <h1 className="text-5xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
+          <h1 className="text-5xl md:text-6xl font-bold mb-6 bg-linear-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
             Get in Touch
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
@@ -52,7 +52,7 @@ export default function Contact() {
           >
             <div className="bg-white p-8 rounded-xl border-2 border-purple-200 hover:border-pink-400 transition-all">
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-gradient-to-br from-purple-600 to-pink-600 rounded-lg flex items-center justify-center text-white text-xl">
+                <div className="w-12 h-12 bg-linear-to-br from-purple-600 to-pink-600 rounded-lg flex items-center justify-center text-white text-xl">
                   <HiPhone />
                 </div>
                 <div>
@@ -64,7 +64,7 @@ export default function Contact() {
 
             <div className="bg-white p-8 rounded-xl border-2 border-purple-200 hover:border-pink-400 transition-all">
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-gradient-to-br from-purple-600 to-pink-600 rounded-lg flex items-center justify-center text-white text-xl">
+                <div className="w-12 h-12 bg-linear-to-br from-purple-600 to-pink-600 rounded-lg flex items-center justify-center text-white text-xl">
                   <HiMail />
                 </div>
                 <div>
@@ -76,7 +76,7 @@ export default function Contact() {
 
             <div className="bg-white p-8 rounded-xl border-2 border-purple-200 hover:border-pink-400 transition-all">
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-gradient-to-br from-purple-600 to-pink-600 rounded-lg flex items-center justify-center text-white text-xl">
+                <div className="w-12 h-12 bg-linear-to-br from-purple-600 to-pink-600 rounded-lg flex items-center justify-center text-white text-xl">
                   <HiMapPin />
                 </div>
                 <div>
@@ -150,7 +150,7 @@ export default function Contact() {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               type="submit"
-              className="w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white font-bold py-3 rounded-lg hover:shadow-lg transition-all"
+              className="w-full bg-linear-to-r from-purple-600 to-pink-600 text-white font-bold py-3 rounded-lg hover:shadow-lg transition-all"
             >
               Send Message
             </motion.button>

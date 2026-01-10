@@ -18,7 +18,7 @@ const Hero = () => {
   }
 
   return (
-    <section className="pt-32 pb-20 px-4 bg-gradient-to-br from-purple-50 via-white to-pink-50 min-h-screen flex items-center">
+    <section className="pt-32 pb-20 px-4 bg-linear-to-br from-purple-50 via-white to-pink-50 min-h-screen flex items-center">
       <motion.div
         variants={containerVariants}
         initial="hidden"
@@ -35,9 +35,9 @@ const Hero = () => {
         {/* Main Heading */}
         <motion.h1
           variants={itemVariants}
-          className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-purple-600 via-pink-600 to-red-600 bg-clip-text text-transparent"
+          className="text-5xl md:text-7xl font-bold mb-6 bg-linear-to-r from-purple-600 via-pink-600 to-red-600 bg-clip-text text-transparent"
         >
-          Shree Palace Girls Hostel
+          Vedant Hostel & PG
         </motion.h1>
 
         {/* Subtitle */}
@@ -59,7 +59,7 @@ const Hero = () => {
           >
             <Link
               href="/facilities"
-              className="inline-block bg-gradient-to-r from-purple-600 to-pink-600 text-white px-8 py-4 rounded-lg font-semibold shadow-lg hover:shadow-xl transition-all"
+              className="inline-block bg-linear-to-r from-purple-600 to-pink-600 text-white px-8 py-4 rounded-lg font-semibold shadow-lg hover:shadow-xl transition-all"
             >
               Explore Facilities
             </Link>

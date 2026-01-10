@@ -40,7 +40,7 @@ export default function Facilities() {
   }
 
   return (
-    <div className="pt-32 min-h-screen bg-gradient-to-br from-purple-50 via-white to-pink-50">
+    <div className="pt-32 min-h-screen bg-linear-to-br from-purple-50 via-white to-pink-50">
       <div className="max-w-6xl mx-auto px-4 py-20">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -48,7 +48,7 @@ export default function Facilities() {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
-          <h1 className="text-5xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
+          <h1 className="text-5xl md:text-6xl font-bold mb-6 bg-linear-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
             Our Facilities
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
@@ -80,7 +80,7 @@ export default function Facilities() {
                     transition={{ delay: j * 0.1 }}
                     className="flex items-center gap-3 text-gray-700"
                   >
-                    <span className="w-2 h-2 bg-gradient-to-r from-purple-600 to-pink-600 rounded-full"></span>
+                    <span className="w-2 h-2 bg-linear-to-r from-purple-600 to-pink-600 rounded-full"></span>
                     {item}
                   </motion.li>
                 ))}
