@@ -4,8 +4,8 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Shree Palace Girls Hostel',
-  description: 'Premium girls hostel with comfortable rooms, hygienic meals, and counselling facilities',
+  title: 'VEDANT P.G. & Boys Hostel',
+  description: 'Premium Boys hostel with comfortable rooms, hygienic meals, and counselling facilities',
 }
 
 export default function RootLayout({

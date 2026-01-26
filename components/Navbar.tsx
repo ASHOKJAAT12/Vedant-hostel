@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { useState } from 'react'
 import { motion, AnimatePresence, easeInOut } from 'framer-motion'
 import { HiMenu, HiX } from 'react-icons/hi'
+// import  from "@/app/favicon.ico";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false)
@@ -43,15 +44,28 @@ const Navbar = () => {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <Link href="/">
+          <Link href="/" className="flex  items-center ">
             <motion.div
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="text-2xl font-bold bg-linear-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent"
+              className=" bg-linear-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent"
             >
-              Shree Palace
+              <div className='flex items-center gap-2'>
+                <img src="/hostel-logo.png" alt="Logo" className="w-12 h-12 text-white"/>
+                <span className="text-2xl font-bold bg-linear-to-r from-primary to-secondary bg-clip-text text-transparent">
+                  Vedant Boys Hostel
+                </span>
+              </div>
             </motion.div>
           </Link>
+          {/* <Link href="/" className="flex items-center space-x-3 group">
+            <div className='flex items-center'>
+              <img src="/decoraforyou-logo.svg" alt="Logo" className="w-12 h-12 text-white"/>
+            </div>
+            <span className="text-2xl font-bold bg-linear-to-r from-primary to-secondary bg-clip-text text-transparent">
+              DECORATION FOR YOU
+            </span>
+          </Link> */}
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex space-x-1">
