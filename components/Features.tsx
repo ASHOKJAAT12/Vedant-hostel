@@ -63,7 +63,7 @@ const Features = () => {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4 text-gray-800">
-            Why Choose Shree Palace?
+            Why Choose Vedant Hostel?
           </h2>
           <p className="text-xl text-gray-600">
             Comprehensive facilities designed for student comfort and growth
@@ -82,7 +82,7 @@ const Features = () => {
               key={index}
               variants={itemVariants}
               whileHover={{ y: -8, boxShadow: '0 20px 40px rgba(0,0,0,0.1)' }}
-              className="bg-gradient-to-br from-purple-50 to-pink-50 p-8 rounded-xl border border-purple-200 hover:border-pink-400 transition-all cursor-pointer"
+              className="bg-linear-to-br from-purple-50 to-pink-50 p-8 rounded-xl border border-purple-200 hover:border-pink-400 transition-all cursor-pointer"
               onClick={() => setActiveTab(index)}
             >
               <div className="text-5xl mb-4">{feature.icon}</div>

@@ -35,7 +35,7 @@ const Footer = () => {
           {/* Brand */}
           <motion.div variants={itemVariants}>
             <h3 className="text-2xl font-bold mb-4 bg-linear-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
-              Shree Palace
+              Vedant Boys Hostel
             </h3>
             <p className="text-gray-300 text-sm leading-relaxed">
               Your home away from home, providing comfort, safety, and a supportive community.
@@ -59,15 +59,15 @@ const Footer = () => {
             <div className="space-y-3 text-gray-300 text-sm">
               <div className="flex items-center gap-2">
                 <HiPhone className="w-5 h-5 text-pink-400" />
-                <span>+91 XXXX XXXX XX</span>
+                <span>+91 9468541911</span>
               </div>
               <div className="flex items-center gap-2">
                 <HiMail className="w-5 h-5 text-pink-400" />
-                <span>info@shreepalace.com</span>
+                <span>VedantHostel@gmail.com</span>
               </div>
               <div className="flex items-start gap-2">
                 <HiMapPin className="w-5 h-5 text-pink-400 mt-1" />
-                <span>Campus Road, City, State</span>
+                <span>Sector-4, Udaipur City, Rajasthan</span>
               </div>
             </div>
           </motion.div>
@@ -96,7 +96,7 @@ const Footer = () => {
           className="border-t border-gray-700 pt-8"
         >
           <p className="text-center text-gray-400 text-sm">
-            Copyright © 2024 Shree Palace Girls Hostel. All rights reserved.
+            Copyright © 2026 Vedant Boys Hostel. All rights reserved.
           </p>
         </motion.div>
       </div>

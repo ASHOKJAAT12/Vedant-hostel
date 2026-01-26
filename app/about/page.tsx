@@ -13,7 +13,7 @@ export default function About() {
           className="text-center mb-16"
         >
           <h1 className="text-5xl md:text-6xl font-bold mb-6 bg-linear-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
-            About Shree Palace
+            About Vedant Hostel
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             Dedicated to providing a safe, comfortable, and supportive environment for students.

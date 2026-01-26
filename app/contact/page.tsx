@@ -3,7 +3,7 @@
 import { motion } from 'framer-motion'
 import { useState } from 'react'
 import { HiPhone, HiMail } from 'react-icons/hi'
-import {  HiMapPin } from 'react-icons/hi2'
+import { HiMapPin } from 'react-icons/hi2'
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -12,6 +12,7 @@ export default function Contact() {
     phone: '',
     message: '',
   })
+  const [isSubmitting, setIsSubmitting] = useState(false)
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target
@@ -20,9 +21,32 @@ export default function Contact() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
-    console.log('Form submitted:', formData)
-    alert('Thank you for your inquiry! We will get back to you soon.')
-    setFormData({ name: '', email: '', phone: '', message: '' })
+    
+    if (!formData.name || !formData.email || !formData.message) {
+      alert('Please fill in all required fields.')
+      return
+    }
+
+    setIsSubmitting(true)
+    
+    // Your WhatsApp number (update with your actual number)
+    // const whatsappNumber = '91772795670' // +91 9468541911 without spaces/hyphens
+    const message = `New Contact Form Submission%0A%0A` +
+      `Name: ${formData.name}%0A` +
+      `Email: ${formData.email}%0A` +
+      `Phone: ${formData.phone || 'Not provided'}%0A%0A` +
+      `Message:%0A${formData.message.replace(/\n/g, '%0A')}`
+    
+    const whatsappURL = `https://wa.me/919468541911?text=${message}`
+    
+    // Open WhatsApp
+    window.open(whatsappURL, '_blank')
+    
+    // Reset form after 1 second
+    setTimeout(() => {
+      setFormData({ name: '', email: '', phone: '', message: '' })
+      setIsSubmitting(false)
+    }, 1000)
   }
 
   return (
@@ -42,7 +66,7 @@ export default function Contact() {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-20 mb-12">
           {/* Contact Info */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
@@ -50,26 +74,26 @@ export default function Contact() {
             transition={{ delay: 0.2 }}
             className="space-y-6"
           >
-            <div className="bg-white p-8 rounded-xl border-2 border-purple-200 hover:border-pink-400 transition-all">
+            <div className="bg-white p-8 rounded-xl mb-10 border-2 border-purple-200 hover:border-pink-400 transition-all">
               <div className="flex items-start gap-4">
                 <div className="w-12 h-12 bg-linear-to-br from-purple-600 to-pink-600 rounded-lg flex items-center justify-center text-white text-xl">
                   <HiPhone />
                 </div>
                 <div>
                   <h3 className="text-lg font-bold text-gray-800">Phone</h3>
-                  <p className="text-gray-600">+91 XXXX XXXX XX</p>
+                  <p className="text-gray-600">+91 9468541911</p>
                 </div>
               </div>
             </div>
 
-            <div className="bg-white p-8 rounded-xl border-2 border-purple-200 hover:border-pink-400 transition-all">
+            <div className="bg-white p-8 mb-10 rounded-xl border-2 border-purple-200 hover:border-pink-400 transition-all">
               <div className="flex items-start gap-4">
                 <div className="w-12 h-12 bg-linear-to-br from-purple-600 to-pink-600 rounded-lg flex items-center justify-center text-white text-xl">
                   <HiMail />
                 </div>
                 <div>
                   <h3 className="text-lg font-bold text-gray-800">Email</h3>
-                  <p className="text-gray-600">info@shreepalace.com</p>
+                  <p className="text-gray-600">VedantHostel@gmail.com</p>
                 </div>
               </div>
             </div>
@@ -81,7 +105,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="text-lg font-bold text-gray-800">Location</h3>
-                  <p className="text-gray-600">Campus Road, City, State</p>
+                  <p className="text-gray-600">Sector-4, Udaipur City, Rajasthan </p>
                 </div>
               </div>
             </div>
@@ -96,7 +120,7 @@ export default function Contact() {
             className="space-y-4 bg-white p-8 rounded-xl border-2 border-purple-200"
           >
             <div>
-              <label className="block text-gray-800 font-semibold mb-2">Name</label>
+              <label className="block text-gray-800 font-semibold mb-2">Name <span className="text-red-500">*</span></label>
               <input
                 type="text"
                 name="name"
@@ -109,7 +133,7 @@ export default function Contact() {
             </div>
 
             <div>
-              <label className="block text-gray-800 font-semibold mb-2">Email</label>
+              <label className="block text-gray-800 font-semibold mb-2">Email <span className="text-red-500">*</span></label>
               <input
                 type="email"
                 name="email"
@@ -134,7 +158,7 @@ export default function Contact() {
             </div>
 
             <div>
-              <label className="block text-gray-800 font-semibold mb-2">Message</label>
+              <label className="block text-gray-800 font-semibold mb-2">Message <span className="text-red-500">*</span></label>
               <textarea
                 name="message"
                 value={formData.message}
@@ -150,9 +174,17 @@ export default function Contact() {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               type="submit"
-              className="w-full bg-linear-to-r from-purple-600 to-pink-600 text-white font-bold py-3 rounded-lg hover:shadow-lg transition-all"
+              disabled={isSubmitting}
+              className="w-full bg-linear-to-r from-purple-600 to-pink-600 text-white font-bold py-3 rounded-lg hover:shadow-lg transition-all disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center"
             >
-              Send Message
+              {isSubmitting ? (
+                <>
+                  <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin mr-2"></div>
+                  Opening WhatsApp...
+                </>
+              ) : (
+                'Send Message'
+              )}
             </motion.button>
           </motion.form>
         </div>
